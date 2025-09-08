@@ -1,0 +1,6 @@
+textblob
+transformers
+torch
+speechrecognition
+pyaudio
+streamlit
